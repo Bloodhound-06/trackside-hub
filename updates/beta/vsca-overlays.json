@@ -1,8 +1,8 @@
 {
   "part": "vsca-overlays",
   "version": "0.3.2.0",
-  "notes": "Delta sectors: delta to your best sector, green = your best, purple = fastest in class. Relative + standings use RigOS maths",
+  "notes": "Delta sectors: delta to your best sector (live too), green = your best, purple = fastest in class. Relative + standings use RigOS maths",
   "minLoader": 2,
   "minLauncher": 2,
-  "module": { "url": "https://github.com/Bloodhound-06/trackside-hub/releases/download/overlays-v0.3.2.0/Trackside.Overlays.Module-0.3.2.0.dll", "sha256": "08d827b40185c02e7065cfd2f6bea2db92e53e052ac138847c13508b3b31f2ae", "size": 1415680, "signature": "SqIzXkxCZ0cnuy//3qj8lkfGQdbhvLZUJS38cB4diCqGZgVhUdfVc60hgkegLloaNDxm1SGpQ76UlZkIE5I55/SoAqkpXE4t5LjbVnDybR7xohawZBcfAtTRC0DYJxA54EyZMa3vhRSK/02YKv+VL0We5gx792Z1ckOm7wB0+vuotKXNdlk5lmBjEUAgtMFnrTQnWmBWr4Yne6zBl+e9lvHSq2CL5gSOk4+yAY53IFKA9aI35P8eT4UfXmDDYv7YS+ayHxZKbGvs+lLY3R/+D7ju5uQXfLj56CbAZ/fAc0BzwyTrJ7wNeykUIfA2UD7Hq3tIpNzI/ITtv7HLcOSOS7dVqUAczmut0CogU3ebCcNOQDNlhtvfCQEqzhQLlkNDzVCQbdXpnxNutUK351oj8CgaGSRgGXh4nVpQBxxeUNR2Suf/aHxEaNtkd8zK7oehDb7jYwu+ZBKnE8yLgIcaJZhzJlfwdbZjReV6k9juVMtH0ewWk0wWnmId9LiKpwfd" }
+  "module": { "url": "https://github.com/Bloodhound-06/trackside-hub/releases/download/overlays-v0.3.2.0/Trackside.Overlays.Module-0.3.2.0.dll", "sha256": "0c3b82e2091e2ff93b7755d4879bccf7543f801f2d18ef0dccc314e19e99ac8f", "size": 1416704, "signature": "coZ1ctqjBjvrdpX/hyyKzMr0Vn2Jk+XVs0UByeANffr5dOhMBlWtzfpB/FpfOBTsTuISB7L1wqtPDChCJVzA2KOgkJuXD9njD+GnH2BHMshaaAQ87y4fiuDBdlwEq8BDcI9teJ9wCE7iZ23ZS8se1jlDvPrIwPS0ZNB1PVFX95+UkiSSf8mF1cjT+0kfxsqLK1McpbO/YHeeU+1IfAiO12Ucb/eJ+AkgNiNT6Iu0Y9TD6Kf4Ek3DmXjWm038eMEq/Rlr0VfgwljhUQqH1INMPU+GlAf8B/xHzF8iG/yVdlUALI4E2Cdciunl82VsXaCsWjqFr/jaRLIlebzy5d0sJoM/wM2OtqLNSEOtjCv4OpRHIFjoT1dejI9lpYvu4q3Di0xwKX/HOjcTcgDsoy4qFSUnD+T58GbnGzO5JGCKZ1rU+qNVYaSSH08kVxnXo9/+Iab44P7E5m+aov2+TYU+b72RgGQlhZ2fD6rFYAZuGUvsL00nMeaGuKUMMjrlmBHg" }
 }
