@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <a href="../../releases"><img src="https://img.shields.io/badge/DOWNLOAD-TracksideSetup.exe-E5322D?style=for-the-badge&labelColor=16181D" alt="Download TracksideSetup.exe"></a>
+  <a href="https://github.com/Bloodhound-06/trackside-hub/releases/download/installer/TracksideSetup.exe"><img src="https://img.shields.io/badge/DOWNLOAD-TracksideSetup.exe-E5322D?style=for-the-badge&labelColor=16181D" alt="Download TracksideSetup.exe"></a>
   <br>
   <a href="../../releases"><img src="https://img.shields.io/github/downloads/Bloodhound-06/trackside-hub/total?label=downloads&color=2a2d35&style=flat-square" alt="Downloads"></a>
   <img src="https://img.shields.io/badge/iRacing-SimHub-2a2d35?style=flat-square" alt="iRacing + SimHub">
@@ -100,7 +100,7 @@ Choose red, amber or yellow, with or without the label and the fade.
 <img src="assets/installer.png" alt="The Trackside Hub installer" width="400" align="right">
 
 1. Install [SimHub](https://www.simhubdash.com/) if you don't have it.
-2. Download **TracksideSetup.exe** from the [releases](../../releases).
+2. Download **[TracksideSetup.exe](https://github.com/Bloodhound-06/trackside-hub/releases/download/installer/TracksideSetup.exe)** – always the newest installer. (Every version of every part is under [releases](../../releases).)
 3. Close SimHub, run TracksideSetup.exe, tick the parts you want and click **INSTALL**.
    - **"Windows protected your PC"?** Trackside Hub isn't code-signed (it's free). Click **More info → Run anyway**.
    - Windows may ask for administrator rights once, to put the plugins in SimHub's folder.
