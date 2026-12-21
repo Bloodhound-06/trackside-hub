@@ -1,8 +1,8 @@
 {
   "part": "overlays",
-  "version": "0.3.1.0",
-  "notes": "Relative + standings now use the same gap and position maths as RigOS",
+  "version": "0.3.2.0",
+  "notes": "Delta sectors: delta to your best sector, green = your best, purple = fastest in class. Relative + standings use RigOS maths",
   "minLoader": 2,
   "minLauncher": 2,
-  "module": { "url": "https://github.com/Bloodhound-06/trackside-hub/releases/download/overlays-v0.3.1.0/Trackside.Overlays.Module-0.3.1.0.dll", "sha256": "7b076c880c4fd910808b792a7ad59c9e3f27dccaae6cb4c224deadc97f7f777c", "size": 1412608, "signature": "XtfGUnTPuKJDFMXsugxpmL6q3UTEngcKYsf9mONCoEdjDQRlCF+oQuf82dIZdPm7Uen2tbP8JniZxoYG1+TbTvvDAVBrudbR7pFkLO32oHCSodMXyD+zIL/Awhlz7QykVFJLX0xMWv5IrIC8NE80eD5UgUZlXdmMca3o2N2+2ZhU5+ab+lpbPXygRJWpGWHzlS7qt8b27JWokrASJDgbpydQOse5hIEMsiD4t8BuWtw7aXV2vAn9OZH9/DXUf57VZEfdCw6XXBUBMNqVyotSYnLe1/Y0B9dJzqiLY0tTQ/MdWKEauuU0vkBB4N9VTtRnvNXLENLzDoICu5HtL002p1LLbIrv3+BzJddo0gK36hVBVdgPmiRc5t+GgVtM7PT/Lp91qD/FbzdpNUB+d2Byvb+u7IvdVtMNQNHkLupHNQ1orJN5kGA32f9vG7YDJzztvx2ILCdj0HPmEPxeTVyAeuXCZ4FB0wy+6i2s3NpqXUppycc9XsVcUTCGeBdRh3UR" }
+  "module": { "url": "https://github.com/Bloodhound-06/trackside-hub/releases/download/overlays-v0.3.2.0/Trackside.Overlays.Module-0.3.2.0.dll", "sha256": "08d827b40185c02e7065cfd2f6bea2db92e53e052ac138847c13508b3b31f2ae", "size": 1415680, "signature": "Fa8hnxPeJPBu8d2EXiuXXTNQpbwNNJD+eSxyrKtbsfHay7VeNqdLzlx9xTNYIu1/mBLWBw8WqUFvlwsgeNReO1v6vG71nJHItm7DB73bN+q3Ljlp1rDbHSh3yXF+k/bzc+wWVxk3kt+xgDGCEy1EkPtdOKHn1RKaN23bTgsUUOftI6KnwJ39HbyQ/JRIIhHd9jYVpyjIs+pOFMpLSfCAwTpcQtb1EFMZ1bJpBxp9xXRco8ROKLDCpIaGj2rZ9W5uuJNUfb0hVC4fESaM+Pe3pds0xItOOrQ1C1Jplkr7a0gEr5zejxXPGMLtIOOH9tRrCfE+gsxTCo5eNghCHAu0OyFsa2AAA5q3enB5ucD7uJ2OAJwoRaqIGpJZhdmF1Qm9AiyCOL3QhmWg9TfppJj2gX4tBq+GLX1tWQ3BtXSsTnV9X+zRcExKZTSrqhzwnE80lAohcyQHKUSFtCyX2MYGb3XdB0j5A4NYuhMM7woQ6TW2c8sii/cxd61MvFAxNB+Q" }
 }
