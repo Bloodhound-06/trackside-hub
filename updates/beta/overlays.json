@@ -1,8 +1,8 @@
 {
   "part": "overlays",
-  "version": "0.3.0.1",
-  "notes": "Trackside branding: red palette, new icons",
+  "version": "0.3.1.0",
+  "notes": "Relative + standings now use the same gap and position maths as RigOS",
   "minLoader": 2,
   "minLauncher": 2,
-  "module": { "url": "https://github.com/Bloodhound-06/trackside-hub/releases/download/overlays-v0.3.0.1/Trackside.Overlays.Module-0.3.0.1.dll", "sha256": "7286d56eaba5004b5c72a7cfd4f2f764729ded4f1d0f9884ea08cd759812686c", "size": 1402368, "signature": "QRW/Inh8FIgTvHphuSxR3ST6RzCSHFCVF+Nkq9uP4jtPjvvL4M05LeVU9M2qNy/LurfwV54HFcLCz4Tk5Y5Bji4YiUK30FaHASt7eU7xo2JVlx/V63D3f4X+uktmoYLnuZQQO9Wyf1ozgpFA+M0qNijbsaaWKanxSzCbWdC329fApT0uKBWz8PP1LkUBqdO1kb9IZtarb7dFh+q4sole/BAMYPs3uTss3Glu8o3qwpUu1YeuU6gGA6ph67ZoFJ11gJ3qvITjzEP3byqMGM8hlaIuZlvwBk8KIKxG/9eIGaFg9nlY2lRjtfAOE/duw0uCXPNLPfVtSVHf8huBlwzTkm2Z+mkjVmmfvmp4G7DIzZqTyQVCK1lddDQa4IGlrR1Dmm89xICiWzL1FYLP/zEwSI7b8ZK+AunL7vgfJ/Yqp8P4Ur6doVEEP7smazae7hqMySpa+/KnQnvAVIB4nqeHCgoFYUbJNSKCV2FodwuGyIioozOXR6w8aib3l4Aqx41i" }
+  "module": { "url": "https://github.com/Bloodhound-06/trackside-hub/releases/download/overlays-v0.3.1.0/Trackside.Overlays.Module-0.3.1.0.dll", "sha256": "7b076c880c4fd910808b792a7ad59c9e3f27dccaae6cb4c224deadc97f7f777c", "size": 1412608, "signature": "XtfGUnTPuKJDFMXsugxpmL6q3UTEngcKYsf9mONCoEdjDQRlCF+oQuf82dIZdPm7Uen2tbP8JniZxoYG1+TbTvvDAVBrudbR7pFkLO32oHCSodMXyD+zIL/Awhlz7QykVFJLX0xMWv5IrIC8NE80eD5UgUZlXdmMca3o2N2+2ZhU5+ab+lpbPXygRJWpGWHzlS7qt8b27JWokrASJDgbpydQOse5hIEMsiD4t8BuWtw7aXV2vAn9OZH9/DXUf57VZEfdCw6XXBUBMNqVyotSYnLe1/Y0B9dJzqiLY0tTQ/MdWKEauuU0vkBB4N9VTtRnvNXLENLzDoICu5HtL002p1LLbIrv3+BzJddo0gK36hVBVdgPmiRc5t+GgVtM7PT/Lp91qD/FbzdpNUB+d2Byvb+u7IvdVtMNQNHkLupHNQ1orJN5kGA32f9vG7YDJzztvx2ILCdj0HPmEPxeTVyAeuXCZ4FB0wy+6i2s3NpqXUppycc9XsVcUTCGeBdRh3UR" }
 }
