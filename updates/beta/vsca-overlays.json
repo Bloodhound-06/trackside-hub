@@ -1,7 +1,7 @@
 {
   "part": "vsca-overlays",
   "version": "0.3.0.1",
-  "notes": "Trackside branding: red palette, new icons > D:\\Iracing\\Simhub\\MartelHub\\build\\publish.log",
+  "notes": "Trackside branding: red palette, new icons",
   "minLoader": 2,
   "minLauncher": 2,
   "module": { "url": "https://github.com/Bloodhound-06/trackside-hub/releases/download/overlays-v0.3.0.1/Trackside.Overlays.Module-0.3.0.1.dll", "sha256": "7286d56eaba5004b5c72a7cfd4f2f764729ded4f1d0f9884ea08cd759812686c", "size": 1402368, "signature": "U8OGNJmDs+qJq4mRPfz/Tuc5PAZ+aouJA4+MsDYiC37ltbq2BP6VBnBWUnskpfmQ4fOzm+b6G9h6TflozoebLJQfHqvQPTWcHpc0K6L1vySDcT46wxTayx6yQGa+9k7YGfY9q4/mrpUOCwhgKapGTBuGUGkYJYNp91GicZ+rWZIa3seSHdFZTqsyu9m2t5W1ycpDCoWBDW4E8A44jfOsfx6dna70iltC6V4XbE6I/0bcMXT/WTizzF6WZo8Gce/XeWd2/IUYFYpvQFfxEBQ/mennfnhyOxccaMAWy1emijRctr5DxMBolhD2jkqEZ7MZh2MTp0pa324PLYwdikM+z7wlcwRVo9DM5BBL4TIAAO3R/WIvnXhIp+c6THInldmzAOGJAvORPsGyS4qVVZenk7Ip2KEHn/UzCpd3G+1BIcExK/qOeqcuHUJfp6WLgIr0y7IvL3H+L0nWo2P3Y9skaYrXaRqt37n7zX+HnHnFp/PNezGPI4Oxgev7yWC1fluf" }
