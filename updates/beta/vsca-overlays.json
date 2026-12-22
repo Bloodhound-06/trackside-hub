@@ -1,8 +1,8 @@
 {
   "part": "vsca-overlays",
-  "version": "0.3.3.0",
-  "notes": "New overlay: Trackside Chat (Twitch chat)",
+  "version": "0.3.4.0",
+  "notes": "Trackside Chat: YouTube live chat",
   "minLoader": 2,
   "minLauncher": 2,
-  "module": { "url": "https://github.com/Bloodhound-06/trackside-hub/releases/download/overlays-v0.3.3.0/Trackside.Overlays.Module-0.3.3.0.dll", "sha256": "c8fb8bbd54e72037b48a70d8cde301410f8b48f030512dbec0a9597507ae67fa", "size": 1539584, "signature": "p9xN4/q27S7stQT3hERAvUH9s1qt3lydfLaldDyIl4eaWhpy3wXe0Zk82DaWcqJM4iiAbKUzqBkrGFGYagm6+nXd5WmJpI2OZJmuiiXvFa8d6BC8Y23Mn5qvInoVjBCKtLsvO1OblD7O83L3WJRhHDzMMNg6tdVURiiLaqE0v2tbtMf6SxjVCkA2+cC2INoK9djeFDlDtS9GSoKaArG+YJNWLB7gWzhsEOVMA/qG2n+EJ9dni1EbBWz8JlCBk79U5V+g1fWKk7B/NnuLOXBkVDiKXbm+UCYkCJUhF9C7jRSMktpitOK8BKtGRnMwAe6Yb7eOwcPRluSaOrzIFadE1u8QgNF3rpVES4R2bNMViui/D/dhoSQhx2l80hGcjhm3Ct9r8avFKDydCFoQ9Uto1RcP+BbjiEm/wJPill3JpzZrLfqJlHVktbOrrRGQcd1R88Dp/C7odhHa0yGtCGOzGd6SxJRFHDR8K4mHQ38nwRjmyWslBTWhyetmG5POgTTj" }
+  "module": { "url": "https://github.com/Bloodhound-06/trackside-hub/releases/download/overlays-v0.3.4.0/Trackside.Overlays.Module-0.3.4.0.dll", "sha256": "2867180e3053ae212fc1d653e36a92334076b92ea2cce79d9abf6e0c46734818", "size": 1575424, "signature": "VSFVBLNWVR9qCJCVh/2SCvhdRla8FNqywoVfJ5I2lSL2AIxYVFXJn8Ke8HbOT2grPiEgmb4Tft41qDA3vGVEgmfQQUXD+MXxap35Z7GlaXOaXwAv3SkfRRE3kKQ+UEKAaKzmuO2W5tj88U+S3X7/4BANGeAXmKTrjPvzlnmAXaHMnzvMh/Qsv4anw4uEejH13v/1jDE1QuyMkoRPis8yxUmgsTbKWeWU25ePFdlrOd+kIUpgRzxzjCnD3ALy0p0e+Mv2W+QNaU6JY5VftTZxsGSpthMAB9mbQAL76b4MzIpi+LDccMOCA1q89ChjmQbgYUCtc8E2MJCPGcPOlCd3i+l27NSv2b0Z4rNpINyUScrM28NCUcSJ7pnFaPu6ejtlo1TuvSzpkQ138J5c4cGCZJXxzzDN7hHjvwOAiKtSriiBCB5nsN98u5Sns/FNnc3qXbpGtZiXRWVzcJwY2pGmKxTGa/XEVvAuJ0+tABbDrGY8VzxRJFHJWECVTfHVid39" }
 }

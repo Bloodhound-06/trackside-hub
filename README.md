@@ -17,7 +17,7 @@ updates itself, and can be removed on its own.
 
 | | Part | What you get |
 |---|---|---|
-| 📊 | [**Trackside Overlays**](#-trackside-overlays) | Nine SimHub overlays: relative, standings, flags, weather, spotter, delta, inputs, fuel with a pit window and Twitch chat |
+| 📊 | [**Trackside Overlays**](#-trackside-overlays) | Nine SimHub overlays: relative, standings, flags, weather, spotter, delta, inputs, fuel with a pit window and Twitch / YouTube chat |
 | 🎬 | [**Trackside Director**](#-trackside-director) | Records every session, live stream overlay for OBS, replay videos and a Race Control voice |
 | 🧩 | [**iRacing Extra Properties**](#-install) | Optional, by Romainrob (not ours) – the relative uses it when it's there |
 
@@ -81,7 +81,8 @@ Choose red, amber or yellow, with or without the label and the fade.
   **rejoin** if you boxed this lap, using the pit loss measured on your own stops.
 
 ### Trackside Chat
-Your Twitch chat as floating messages that fade away again, so the screen stays clear while chat is quiet. Type your channel's name – no login needed.
+Your Twitch and / or YouTube live chat as floating messages that fade away again, so the screen stays clear while chat is quiet.
+Twitch: type your channel's name, no login needed. YouTube: type your @handle and paste your own free Google API key (the CHAT tab shows how).
 Choose how many messages, the text size and how long they stay, hide bots and !commands, and messages that name you stand out in gold.
 
 ---
