@@ -1,8 +1,8 @@
 {
   "part": "vsca-overlays",
-  "version": "0.3.2.1",
-  "notes": "Live sector delta now compares with your best run through that sector, so it matches the box",
+  "version": "0.3.3.0",
+  "notes": "New overlay: Trackside Chat (Twitch chat)",
   "minLoader": 2,
   "minLauncher": 2,
-  "module": { "url": "https://github.com/Bloodhound-06/trackside-hub/releases/download/overlays-v0.3.2.1/Trackside.Overlays.Module-0.3.2.1.dll", "sha256": "46ad60f4b20f1f3224f18449774f73c33dec854e040f4eb59e28f331bb3a2742", "size": 1416704, "signature": "dbBvKqTM4/JZvm39JlNdDm78fyo5gtEyJW0Y2aSaZMxfn59O4VzzPoW0fUHlGqw2r2ex6IhQ/xdRS5WO1371TQcufRbdp6HrT5+aP/zhyEiEpu1N5myDcLgutBUyvuiNMjxef2TrTMtBQujpv1EszK761hwfKnjNQIO1BS67N66sRJSW7iij9ibthxg+nPHPOFGsbiX/f8+LO5aI2jLuLtHA3FAzIqmrFRkBaQPTgJAUy2pnqoj6fELbWyr3YlwTdv10puk4cxgAanF7rETTrQNvtZwdjbP+3Lbv0Hf5mQCJJKTxE09K4Dp+UgHEPeT0e1n5mO3ojBQJpQ+0j6gImqDkwJ7W+NcjQX2LHwgaBFIjrFNXmISW0HRUHXbIr6Z6ZhVLvr2xM8foE5GfLx7J+T7eIJ2Q35J3I0YnwvwV8iNtOnudr8ycxvsu5ovIX2NVYF/aDnL7gPZsMq4Rj+ODxmVmU8JBrq7ENexbmwjNNQK1eaZthswWJsxwli8NK26r" }
+  "module": { "url": "https://github.com/Bloodhound-06/trackside-hub/releases/download/overlays-v0.3.3.0/Trackside.Overlays.Module-0.3.3.0.dll", "sha256": "c8fb8bbd54e72037b48a70d8cde301410f8b48f030512dbec0a9597507ae67fa", "size": 1539584, "signature": "p9xN4/q27S7stQT3hERAvUH9s1qt3lydfLaldDyIl4eaWhpy3wXe0Zk82DaWcqJM4iiAbKUzqBkrGFGYagm6+nXd5WmJpI2OZJmuiiXvFa8d6BC8Y23Mn5qvInoVjBCKtLsvO1OblD7O83L3WJRhHDzMMNg6tdVURiiLaqE0v2tbtMf6SxjVCkA2+cC2INoK9djeFDlDtS9GSoKaArG+YJNWLB7gWzhsEOVMA/qG2n+EJ9dni1EbBWz8JlCBk79U5V+g1fWKk7B/NnuLOXBkVDiKXbm+UCYkCJUhF9C7jRSMktpitOK8BKtGRnMwAe6Yb7eOwcPRluSaOrzIFadE1u8QgNF3rpVES4R2bNMViui/D/dhoSQhx2l80hGcjhm3Ct9r8avFKDydCFoQ9Uto1RcP+BbjiEm/wJPill3JpzZrLfqJlHVktbOrrRGQcd1R88Dp/C7odhHa0yGtCGOzGd6SxJRFHDR8K4mHQ38nwRjmyWslBTWhyetmG5POgTTj" }
 }

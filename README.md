@@ -17,7 +17,7 @@ updates itself, and can be removed on its own.
 
 | | Part | What you get |
 |---|---|---|
-| 📊 | [**Trackside Overlays**](#-trackside-overlays) | Eight SimHub overlays: relative, standings, flags, weather, spotter, delta, inputs and fuel with a pit window |
+| 📊 | [**Trackside Overlays**](#-trackside-overlays) | Nine SimHub overlays: relative, standings, flags, weather, spotter, delta, inputs, fuel with a pit window and Twitch chat |
 | 🎬 | [**Trackside Director**](#-trackside-director) | Records every session, live stream overlay for OBS, replay videos and a Race Control voice |
 | 🧩 | [**iRacing Extra Properties**](#-install) | Optional, by Romainrob (not ours) – the relative uses it when it's there |
 
@@ -25,7 +25,7 @@ updates itself, and can be removed on its own.
 
 ## 📊 Trackside Overlays
 
-Eight overlays in one look, with class colours from iRacing – or your league's own classes (from its live timing page or a Joel Real Timing file).
+Nine overlays in one look, with class colours from iRacing – or your league's own classes (from its live timing page or a Joel Real Timing file).
 Each has its own tab on the **Trackside Overlays** page in SimHub, with a live preview, plus a **General** tab for opacity and class colours.
 
 ### Trackside Relative
@@ -79,6 +79,10 @@ Choose red, amber or yellow, with or without the label and the fade.
 - **Fuel:** fuel per lap from your own clean laps (remembered per car + track), laps to the flag, fuel to finish, what to add at the stop,
   the save target to skip a stop and a pit-menu check – plus a **pit window** (the laps you can box on and still finish) and where you'd
   **rejoin** if you boxed this lap, using the pit loss measured on your own stops.
+
+### Trackside Chat
+Your Twitch chat as floating messages that fade away again, so the screen stays clear while chat is quiet. Type your channel's name – no login needed.
+Choose how many messages, the text size and how long they stay, hide bots and !commands, and messages that name you stand out in gold.
 
 ---
 
