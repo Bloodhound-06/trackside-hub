@@ -19,6 +19,7 @@ updates itself, and can be removed on its own.
 |---|---|---|
 | 📊 | [**Trackside Overlays**](#-trackside-overlays) | Nine SimHub overlays: relative, standings, flags, weather, spotter, delta, inputs, fuel with a pit window and Twitch / YouTube chat |
 | 🎬 | [**Trackside Director**](#-trackside-director) | Records every session, live stream overlay for OBS, replay videos and a Race Control voice |
+| 📡 | [**MM Pulse**](#-mm-pulse) | Your team follows your car live in a browser while you drive (needs your team's MM Pulse server) |
 | 🧩 | [**iRacing Extra Properties**](#-install) | Optional, by Romainrob (not ours) – the relative uses it when it's there |
 
 ---
@@ -100,6 +101,15 @@ Choose how many messages, the text size and how long they stay, hide bots and !c
 
 ---
 
+## 📡 MM Pulse
+
+Sends your car to your team's MM Pulse server while you drive: position, gaps, laps, fuel and stint, so your team can follow the race live.
+
+- **Only with a connect link.** Your team gives every driver their own; paste it on the **MM Pulse** page in SimHub. Without a link nothing is sent.
+- **Only while you're in the car.** Not in the garage, in replays or while a teammate drives.
+
+---
+
 ## 💾 Install
 
 <img src="assets/installer.png" alt="The Trackside Hub installer" width="400" align="right">
@@ -112,6 +122,7 @@ Choose how many messages, the text size and how long they stay, hide bots and !c
 4. Start SimHub and click **Yes** when it asks to enable the new plugins.
 5. **Trackside Overlays:** SimHub → Dash Studio → Overlays → switch on the ones you want.
    **Trackside Director:** open it from the Start menu.
+   **MM Pulse:** paste your connect link on its page in SimHub.
 
 **Want iRacing Extra Properties?** Tick it and the installer opens [Romainrob's download page](https://www.simhubdash.com/community-2/dashboard-templates/romainrobs-collection/).
 
@@ -126,7 +137,7 @@ Each part updates itself. New versions come to the **beta** channel first; switc
 
 ### Add or remove a part
 - **Add:** open **Trackside Hub** from the Start menu, tick the part, INSTALL.
-- **Remove:** Windows Settings → Apps → Installed apps → **Trackside Director** or **Trackside Overlays** → Uninstall. Only that part goes, and you choose whether to keep its settings. If SimHub is open, the part disappears when you close SimHub.
+- **Remove:** Windows Settings → Apps → Installed apps → **Trackside Director**, **Trackside Overlays** or **MM Pulse** → Uninstall. Only that part goes, and you choose whether to keep its settings. If SimHub is open, the part disappears when you close SimHub.
 - **Trackside Hub** itself has its own entry too – removing it keeps the parts you installed.
 
 ---
