@@ -15,16 +15,16 @@ updates itself, and can be removed on its own.
 
 <p align="center"><img src="assets/hero.png" alt="Trackside Hub: Trackside Overlays during a race, Trackside Director's stream overlay and the installer" width="100%"></p>
 
-| | Part | What you get |
-|---|---|---|
-| 📊 | [**Trackside Overlays**](#-trackside-overlays) | Nine SimHub overlays: relative, standings, flags, weather, spotter, delta, inputs, fuel with a pit window and Twitch / YouTube chat |
-| 🎬 | [**Trackside Director**](#-trackside-director) | Records every session, live stream overlay for OBS, replay videos and a Race Control voice |
-| 📡 | [**MM Pulse**](#-mm-pulse) | The team follows your car live in a browser while you drive – **Martel Motorsports drivers only for now** |
-| 🧩 | [**iRacing Extra Properties**](#-install-guide) | Optional, by Romainrob (not ours) – the relative uses it when it's there |
+| Part | What you get |
+|---|---|
+| [**Trackside Overlays**](#trackside-overlays) | Nine SimHub overlays: relative, standings, flags, weather, spotter, delta, inputs, fuel with a pit window and Twitch / YouTube chat |
+| [**Trackside Director**](#trackside-director) | Records every session, live stream overlay for OBS, replay videos and a Race Control voice |
+| [**MM Pulse**](#mm-pulse) | The team follows your car live in a browser while you drive – **Martel Motorsports drivers only for now** |
+| [**iRacing Extra Properties**](#install-guide) | Optional, by Romainrob (not ours) – the relative uses it when it's there |
 
 ---
 
-## 📊 Trackside Overlays
+## Trackside Overlays
 
 Nine overlays in one look, with class colours from iRacing – or your league's own classes (from its live timing page or a Joel Real Timing file).
 Each has its own tab on the **Trackside Overlays** page in SimHub, with a live preview, plus a **General** tab for opacity and class colours.
@@ -88,7 +88,7 @@ Choose how many messages, the text size and how long they stay, hide bots and !c
 
 ---
 
-## 🎬 Trackside Director
+## Trackside Director
 <sub>was Kerbside, then Director</sub>
 
 <p align="center"><img src="assets/director-overlay.png" alt="Trackside Director's stream overlay with a Race Control caption" width="100%"></p>
@@ -101,7 +101,7 @@ Choose how many messages, the text size and how long they stay, hide bots and !c
 
 ---
 
-## 📡 MM Pulse
+## MM Pulse
 
 **Only for Martel Motorsports drivers for now.** Shows your car live on the team's own website while you drive, so the team can follow the race.
 Not on the team? Leave it unticked – the other parts don't need it.
@@ -113,7 +113,7 @@ Not on the team? Leave it unticked – the other parts don't need it.
 
 ---
 
-## 💾 Install guide
+## Install guide
 
 <img src="assets/installer.png" alt="The Trackside Hub installer" width="400" align="right">
 
@@ -147,12 +147,12 @@ The setting counts for every part, and each one downloads its newest version whe
 ### Get your MM Pulse connect link
 For Martel Motorsports drivers. Every driver has their own link.
 
-1. Ask the team leadership in the team's Discord for access. You get the website's address and your login in a private message.
+1. Contact Oliver Pettersen in the team's Discord for access. You get the website's address and your login in a private message.
 2. Log in and copy your connect link from **Overview**.
 3. In SimHub, open the **MM Pulse** page, paste the link and press **Save**.
 4. It should say **Connected**. Your car shows up on the website when you drive.
 
-**Treat the link like a password:** don't share it, post it or show it on stream. If someone else has seen it, tell the team leadership.
+**Treat the link like a password:** don't share it, post it or show it on stream. If someone else has seen it, contact Oliver Pettersen.
 
 ### Something not working?
 | What you see | What to do |
@@ -161,7 +161,7 @@ For Martel Motorsports drivers. Every driver has their own link.
 | The installer says SimHub is running | Close it from the tray too (bottom right), then press **INSTALL** again |
 | The installer can't find SimHub | Use **Browse** to pick the folder that contains `SimHubWPF.exe` |
 | The overlays aren't in Dash Studio | Check that the **Trackside Overlays** page shows a version number, then restart SimHub |
-| MM Pulse doesn't accept your key | Copy your link again from **Overview**, or ask the team leadership for a new one |
+| MM Pulse doesn't accept your key | Copy your link again from **Overview**, or contact Oliver Pettersen for a new one |
 | MM Pulse can't reach the server | The website may be offline. MM Pulse keeps trying by itself |
 
 ### Updates
