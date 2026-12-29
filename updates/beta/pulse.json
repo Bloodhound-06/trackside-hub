@@ -1,8 +1,8 @@
 {
   "part": "pulse",
-  "version": "0.1.0.0",
-  "notes": "First version",
+  "version": "0.2.0.0",
+  "notes": "Same numbers as RigOS",
   "minLoader": 2,
   "minLauncher": 2,
-  "module": { "url": "https://github.com/Bloodhound-06/trackside-hub/releases/download/pulse-v0.1.0.0/Trackside.Pulse.Module-0.1.0.0.dll", "sha256": "ed1f12025d46ca5fee0ded81cd034c62f792db27c955f0e0d63ccc60cbf8fa3d", "size": 42496, "signature": "sq+/lfqDTgu4ox0FnXgwgJtHX1v8Edmw3/BUh5Ou2qMSoUxwxHZ4ttC2g3QXpoQGb0swvxqd0jgaQHf4F2YljScXbDoxev4DwUFiSfm7ap5ZQ43eKKAOdT/xFBNhgc1Vaept0G83nYtENXSAwU35gfY40l9O7AcYjP48fxH/lb+KH+PPkgkUFvg4oSr+RSfGfWoVlDz4xjawys3U4wpqJ7lhjSxA11/cESWv+lxQ9UbTRODcUV0TrKJAVSH0jdX4cvI7pZE/jcWZ1Astx2p2/Crb8U8TAAJpGNfL8LoZxWYRF+KM0PXNEq5nuJnYm092jZu9xa9VB+hc4+XqWJYsEumhi7uMN1ic28bnEq1z5OZdlHkm9wSeiAnAI8GlCaHQE4J1M4FVkGp3YedsOFPljRrSGnwF32jRWjORZr0cRMvsxaYFSmqyzLkz9z3RBCTT0eKTj2Ha7TOzwhS5N9b+qKehTld0Qoe0Un7KvD8QmJ4lufMzm+pBi4b8/8+XE66M" }
+  "module": { "url": "https://github.com/Bloodhound-06/trackside-hub/releases/download/pulse-v0.2.0.0/Trackside.Pulse.Module-0.2.0.0.dll", "sha256": "280ded1a74e1640bf153cfb7931051f99af47656068463e8b05238f44aef14fe", "size": 145920, "signature": "AMMN/+8BDFd+nKgSReW86/Rsi+H68udw7PO8iPCKsnRpWTb5K+GlRfZLuAzIOZ1TB0pJ7OveYAZb+M/0aNcoJ2Q3HqcW3uYDCSJeT/7kfZvDPKj+E5aDw48ZgrcuJFLwr/M20IofI8o3n3urV3JfdJGpaXFCneeneaRqhUfcXuCRF3iItoFsxgDrI0uDJ16mn6o2XOzurLIpjCy0aUERPzBXXxlaHv3frYVB4G1yT+hhNiRyXoevPj+vQOdb7IxN3xyEC4xv2wE1SxPbtaEs3P3wvhCWH/LDtZ4tVZs2XWMDnH6lXCWCqt6BeOJS3274CxWL8QnRalxMBW8BWlQiZbhLil4NJeY+MvwIhAQbpPbNfuwXnzQefzQuDPO+vJX+pw8H6Jf+1GpVPhT+GeI5nktwvOcZPzwWyNCxXEjyoiTtbuXIiqA8SY6QnTsXJJVjnUs30lcJ5dHRmnbZVxDxuwZas5/Eofav3VxrQwRSfgdUM1QFQ2jfepfntLFp05xU" }
 }
