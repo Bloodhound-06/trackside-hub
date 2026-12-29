@@ -19,8 +19,8 @@ updates itself, and can be removed on its own.
 |---|---|---|
 | 📊 | [**Trackside Overlays**](#-trackside-overlays) | Nine SimHub overlays: relative, standings, flags, weather, spotter, delta, inputs, fuel with a pit window and Twitch / YouTube chat |
 | 🎬 | [**Trackside Director**](#-trackside-director) | Records every session, live stream overlay for OBS, replay videos and a Race Control voice |
-| 📡 | [**MM Pulse**](#-mm-pulse) | Your team follows your car live in a browser while you drive (needs your team's MM Pulse server) |
-| 🧩 | [**iRacing Extra Properties**](#-install) | Optional, by Romainrob (not ours) – the relative uses it when it's there |
+| 📡 | [**MM Pulse**](#-mm-pulse) | The team follows your car live in a browser while you drive – **Martel Motorsports drivers only for now** |
+| 🧩 | [**iRacing Extra Properties**](#-install-guide) | Optional, by Romainrob (not ours) – the relative uses it when it's there |
 
 ---
 
@@ -103,42 +103,81 @@ Choose how many messages, the text size and how long they stay, hide bots and !c
 
 ## 📡 MM Pulse
 
-Sends your car to your team's MM Pulse server while you drive: position, gaps, laps, fuel and stint, so your team can follow the race live.
+**Only for Martel Motorsports drivers for now.** Shows your car live on the team's own website while you drive, so the team can follow the race.
+Not on the team? Leave it unticked – the other parts don't need it.
 
-- **Only with a connect link.** Your team gives every driver their own; paste it on the **MM Pulse** page in SimHub. Without a link nothing is sent.
-- **Only while you're in the car.** Not in the garage, in replays or while a teammate drives.
+- **Needs your personal connect link.** Without one, nothing is sent. See [how to get yours](#get-your-mm-pulse-connect-link).
+- **What it sends while you're in the car:** position, gaps, laps, fuel, stint, incidents, weather, flags and the running order, including driver names.
+- **When you're not in the car** (garage, replays, a teammate driving): no car data, only a short check-in with a random PC ID, the plugin version and the session number.
+- **To stop sending:** empty the link box on the **MM Pulse** page in SimHub and press **Save**.
 
 ---
 
-## 💾 Install
+## 💾 Install guide
 
 <img src="assets/installer.png" alt="The Trackside Hub installer" width="400" align="right">
 
-1. Install [SimHub](https://www.simhubdash.com/) if you don't have it.
-2. Download **[TracksideSetup.exe](https://github.com/Bloodhound-06/trackside-hub/releases/download/installer/TracksideSetup.exe)** – always the newest installer. (Every version of every part is under [releases](../../releases).)
-3. Close SimHub, run TracksideSetup.exe, tick the parts you want and click **INSTALL**.
-   - **"Windows protected your PC"?** Trackside Hub isn't code-signed (it's free). Click **More info → Run anyway**.
-   - Windows may ask for administrator rights once, to put the plugins in SimHub's folder.
-4. Start SimHub and click **Yes** when it asks to enable the new plugins.
-5. **Trackside Overlays:** SimHub → Dash Studio → Overlays → switch on the ones you want.
-   **Trackside Director:** open it from the Start menu.
-   **MM Pulse:** paste your connect link on its page in SimHub.
+**You need:** a Windows PC with iRacing, [SimHub](https://www.simhubdash.com/) and an internet connection.
 
-**Want iRacing Extra Properties?** Tick it and the installer opens [Romainrob's download page](https://www.simhubdash.com/community-2/dashboard-templates/romainrobs-collection/).
+**1. Download**<br>
+Get **[TracksideSetup.exe](https://github.com/Bloodhound-06/trackside-hub/releases/download/installer/TracksideSetup.exe)** – the link always gives the newest installer.
 
-**Had Martel Hub?** Run TracksideSetup.exe – it finds Director and Martel Overlays, moves your recordings, settings, PBs and fuel data over and removes the old versions. Switch the Trackside overlays on again in Dash Studio (their names changed).
+**2. Close SimHub**<br>
+Close it completely, also from the tray (bottom right).
 
-**Coming from Kerbside?** Tick Trackside Director – your recordings and settings move over and Kerbside is removed.
+**3. Install**<br>
+Run TracksideSetup.exe, tick the parts you want and click **INSTALL**.
+- **"Windows protected your PC"?** Trackside Hub isn't code-signed (it's free). Click **More info → Run anyway**.
+- Click **Yes** if Windows asks for administrator rights. They're needed to put the plugins in SimHub's folder.
+
+**4. Start SimHub**<br>
+Click **Yes** when it asks to enable the new plugins.
+
+**5. Switch to the beta channel** (needed for now)<br>
+There is no stable version yet. Open the SimHub page of any part you installed, set **Channel** to **beta**, then close SimHub completely and start it again.
+The setting counts for every part, and each one downloads its newest version when SimHub starts.
+
+**6. Set up your parts**
+- **Trackside Overlays:** SimHub → Dash Studio → Overlays → switch on the ones you want.
+- **Trackside Director:** open it from the Start menu.
+- **MM Pulse:** paste your connect link, see below.
 
 <br clear="right">
 
+### Get your MM Pulse connect link
+For Martel Motorsports drivers. Every driver has their own link.
+
+1. Ask the team leadership in the team's Discord for access. You get the website's address and your login in a private message.
+2. Log in and copy your connect link from **Overview**.
+3. In SimHub, open the **MM Pulse** page, paste the link and press **Save**.
+4. It should say **Connected**. Your car shows up on the website when you drive.
+
+**Treat the link like a password:** don't share it, post it or show it on stream. If someone else has seen it, tell the team leadership.
+
+### Something not working?
+| What you see | What to do |
+|---|---|
+| "Couldn't check for updates" or "Not downloaded yet" | Set **Channel** to **beta** (step 5), check your internet connection and restart SimHub |
+| The installer says SimHub is running | Close it from the tray too (bottom right), then press **INSTALL** again |
+| The installer can't find SimHub | Use **Browse** to pick the folder that contains `SimHubWPF.exe` |
+| The overlays aren't in Dash Studio | Check that the **Trackside Overlays** page shows a version number, then restart SimHub |
+| MM Pulse doesn't accept your key | Copy your link again from **Overview**, or ask the team leadership for a new one |
+| MM Pulse can't reach the server | The website may be offline. MM Pulse keeps trying by itself |
+
 ### Updates
-Each part updates itself. New versions come to the **beta** channel first; switch channel on any part's SimHub page (the setting is shared by all parts).
+Each part updates itself. New versions come to the **beta** channel first (for now, everything is on beta); switch channel on any part's SimHub page (the setting is shared by all parts).
+
+### iRacing Extra Properties
+Tick it and the installer opens [Romainrob's download page](https://www.simhubdash.com/community-2/dashboard-templates/romainrobs-collection/).
 
 ### Add or remove a part
 - **Add:** open **Trackside Hub** from the Start menu, tick the part, INSTALL.
 - **Remove:** Windows Settings → Apps → Installed apps → **Trackside Director**, **Trackside Overlays** or **MM Pulse** → Uninstall. Only that part goes, and you choose whether to keep its settings. If SimHub is open, the part disappears when you close SimHub.
 - **Trackside Hub** itself has its own entry too – removing it keeps the parts you installed.
+
+### Coming from an older version
+- **Martel Hub:** run TracksideSetup.exe – it finds Director and Martel Overlays, moves your recordings, settings, PBs and fuel data over and removes the old versions. Switch the Trackside overlays on again in Dash Studio (their names changed).
+- **Kerbside:** tick Trackside Director – your recordings and settings move over and Kerbside is removed.
 
 ---
 
