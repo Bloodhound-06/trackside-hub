@@ -1,8 +1,8 @@
 {
   "part": "pulse",
-  "version": "0.2.0.0",
-  "notes": "Same numbers as RigOS",
+  "version": "0.2.0.1",
+  "notes": "0.2.0.1: VSCA safety car no longer takes a class slot",
   "minLoader": 2,
   "minLauncher": 2,
-  "module": { "url": "https://github.com/Bloodhound-06/trackside-hub/releases/download/pulse-v0.2.0.0/Trackside.Pulse.Module-0.2.0.0.dll", "sha256": "280ded1a74e1640bf153cfb7931051f99af47656068463e8b05238f44aef14fe", "size": 145920, "signature": "AMMN/+8BDFd+nKgSReW86/Rsi+H68udw7PO8iPCKsnRpWTb5K+GlRfZLuAzIOZ1TB0pJ7OveYAZb+M/0aNcoJ2Q3HqcW3uYDCSJeT/7kfZvDPKj+E5aDw48ZgrcuJFLwr/M20IofI8o3n3urV3JfdJGpaXFCneeneaRqhUfcXuCRF3iItoFsxgDrI0uDJ16mn6o2XOzurLIpjCy0aUERPzBXXxlaHv3frYVB4G1yT+hhNiRyXoevPj+vQOdb7IxN3xyEC4xv2wE1SxPbtaEs3P3wvhCWH/LDtZ4tVZs2XWMDnH6lXCWCqt6BeOJS3274CxWL8QnRalxMBW8BWlQiZbhLil4NJeY+MvwIhAQbpPbNfuwXnzQefzQuDPO+vJX+pw8H6Jf+1GpVPhT+GeI5nktwvOcZPzwWyNCxXEjyoiTtbuXIiqA8SY6QnTsXJJVjnUs30lcJ5dHRmnbZVxDxuwZas5/Eofav3VxrQwRSfgdUM1QFQ2jfepfntLFp05xU" }
+  "module": { "url": "https://github.com/Bloodhound-06/trackside-hub/releases/download/pulse-v0.2.0.1/Trackside.Pulse.Module-0.2.0.1.dll", "sha256": "223e922bc918effaeeef4bd12d29d8d9b58446dd19ce509bdc44330baa8b8c8b", "size": 146944, "signature": "BwO+Jfij3Vr5cbpBXAdRrhmgYyJ/29VVP9zks3YexT3pxYQZ5SKVZhziFqVFqrTQRlat3GqGNaJWAZfCy4szDLyzRWCoWKT749g135HkpbaFk+/dUwMoj1FsZ7rCjFqkSADSP/FkW9h1sU9mKpoLbJtx8fAZRPa2HcHvZ55Ndlf2LXZnoWZfVSPhsA98hCzeyyd+4ULIQW9dSfuMIliwmMyEB3VqI4gnAMjhi+nOEe4BY1slcCZ7sGPp1xen2r+1ldJcJPyVAbUG6tdJVzqErMNgMf/1Pn4Jy6ki8QmtAmgSJNy3cm7ERZQPID+KGlb/k6GtBH2SipplpU8buxzx+Q7V38qOCW3uNs6cX8S87C9zO38Amlb7bHL49eF3b5zdL+SS2y3Cse2DSuUKvw9QJlF3vnNeueS9Izcipt+kdKmHwBs6S9CyNoQ4mUcCq63dh4cSPoDnK+o6Db6UoMgGPGsyWmXn4bMl5I4X0Gf9ghRRXcHdrT0PBofKFDhTXJgp" }
 }
